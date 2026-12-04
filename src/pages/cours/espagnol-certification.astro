@@ -116,19 +116,22 @@ const schema = [
 
   <section class="section-gap bg-white/50">
     <div class="container-shell">
-      <div class="mb-10 max-w-3xl">
-        <h2 class="text-4xl">Comment se déroulent les cours ?</h2>
+      <div class="mb-10 max-w-3xl space-y-3">
+        <p class="eyebrow">Résultats attendus</p>
+        <h2 class="text-4xl">Vous avancez avec des priorités nettes</h2>
+        <p class="text-lg leading-8 text-ink/75">
+          L’objectif n’est pas de multiplier les exercices. L’objectif est de travailler ce qui vous fait progresser de manière utile avant l’examen.
+        </p>
       </div>
       <div class="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2">
         {[
-          ["Le premier cours", "Nous parlons de votre objectif, puis je vous propose une activité pour repérer vos points forts et les difficultés à travailler en priorité."],
-          ["Un plan adapté à votre rythme", "Nous choisissons quoi travailler en cours et entre les séances, selon votre niveau, vos disponibilités et, si vous préparez un examen, la date prévue."],
-          ["De la pratique en cours", "Sur le tableau interactif partagé, vous pouvez annoter un texte, reformuler une phrase ou structurer une réponse à l’oral. Je vous guide et vous corrige en direct."],
-          ["Des retours pour le cours suivant", "Je vous indique ce qui a progressé et ce qu’il faut retravailler. Si vous préparez le DELE B2, nous utilisons aussi les simulations pour ajuster votre préparation."]
-        ].map(([title, text]) => (
+          "Comprendre la structure de l’examen et les critères qui comptent.",
+          "Renforcer l’oral et l’écrit avec des exercices utiles plutôt que dispersés.",
+          "Corriger les faiblesses récurrentes qui bloquent le passage de B1 à B2.",
+          "Gagner en confiance avec des simulations et du feedback précis."
+        ].map((item) => (
           <div class="surface-card h-full p-6">
-            <h3 class="text-xl font-bold">{title}</h3>
-            <p class="mt-3 leading-7 text-ink/75">{text}</p>
+            <p class="leading-7 text-ink/75">{item}</p>
           </div>
         ))}
       </div>
