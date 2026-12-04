@@ -114,30 +114,6 @@ const schema = [
     </div>
   </section>
 
-  <section class="section-gap bg-white/50">
-    <div class="container-shell">
-      <div class="mb-10 max-w-3xl space-y-3">
-        <p class="eyebrow">Résultats attendus</p>
-        <h2 class="text-4xl">Vous avancez avec des priorités nettes</h2>
-        <p class="text-lg leading-8 text-ink/75">
-          L’objectif n’est pas de multiplier les exercices. L’objectif est de travailler ce qui vous fait progresser de manière utile avant l’examen.
-        </p>
-      </div>
-      <div class="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2">
-        {[
-          "Comprendre la structure de l’examen et les critères qui comptent.",
-          "Renforcer l’oral et l’écrit avec des exercices utiles plutôt que dispersés.",
-          "Corriger les faiblesses récurrentes qui bloquent le passage de B1 à B2.",
-          "Gagner en confiance avec des simulations et du feedback précis."
-        ].map((item) => (
-          <div class="surface-card h-full p-6">
-            <p class="leading-7 text-ink/75">{item}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </section>
-
   <section class="section-gap">
     <div class="container-shell">
       <div class="mb-8">
@@ -155,6 +131,30 @@ const schema = [
             <p class="mt-3 leading-7 text-ink/75">{text}</p>
           </div>
         ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section-gap bg-white/50">
+    <div class="container-shell">
+      <div class="mb-10 max-w-3xl">
+        <h2 class="text-4xl">Ce que vous apprenez à faire en cours</h2>
+      </div>
+      <div class="mx-auto grid max-w-5xl gap-4 sm:grid-cols-2">
+        {[
+          ["Défendre votre point de vue à l’oral", "Organisez vos idées, appuyez vos arguments sur des exemples et répondez aux questions de votre interlocuteur."],
+          ["Écrire des textes plus clairs", "Structurez vos idées, reliez vos arguments et adaptez votre ton à la situation."],
+          ["Vous exprimer avec plus de précision", "Repérez les erreurs qui reviennent et réutilisez les formulations travaillées en cours dans vos prochaines réponses."],
+          ["Aborder les épreuves du DELE B2", "Si vous préparez l’examen, apprenez à lire les consignes, à gérer votre temps et à comprendre ce qui est évalué dans vos réponses."]
+        ].map(([title, text]) => (
+          <div class="surface-card h-full p-6">
+            <h3 class="text-xl font-bold">{title}</h3>
+            <p class="mt-3 leading-7 text-ink/75">{text}</p>
+          </div>
+        ))}
+      </div>
+      <div class="mx-auto mt-8 max-w-5xl">
+        <a href="/contact" class="btn-primary">Demander un premier cours</a>
       </div>
     </div>
   </section>
