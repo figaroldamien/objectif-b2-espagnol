@@ -168,19 +168,16 @@ const schema = [
         </p>
       </div>
       <div class="surface-card p-8">
-        <ul class="grid gap-4 leading-7 text-ink/75 sm:grid-cols-2">
+        <ol class="list-decimal space-y-4 pl-6 leading-7 text-ink/75 marker:font-bold marker:text-accent">
           {[
             "Une séance adaptée à votre niveau et à votre objectif, avec des corrections en direct.",
             "Deux façons de suivre le cours, selon votre préférence. Vous pouvez écrire et annoter avec moi sur un tableau interactif partagé, ou suivre mes explications pendant que je partage mon écran.",
             "Après chaque cours, je vous envoie le PDF des notes de la séance et les supports utilisés, quelle que soit l’option choisie.",
             "Si vous le souhaitez, je vous propose des exercices pour continuer à pratiquer entre les cours."
           ].map((item) => (
-            <li class="flex items-start gap-3">
-              <span class="mt-2 h-2.5 w-2.5 rounded-full bg-accent"></span>
-              <span>{item}</span>
-            </li>
+            <li class="pl-1">{item}</li>
           ))}
-        </ul>
+        </ol>
         <div class="mt-8">
           <a href="/contact" class="btn-primary">Demander un premier cours</a>
         </div>
