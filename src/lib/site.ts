@@ -37,7 +37,7 @@ export const primaryCtas = {
     href: siteConfig.miniTestPath
   },
   diagnostic: {
-    label: "Réserver mon bilan gratuit",
+    label: "Réserver un échange gratuit",
     href: siteConfig.bilanPath
   },
   guide: {
