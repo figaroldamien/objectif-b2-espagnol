@@ -103,12 +103,17 @@ const schema = [
       {[
         ["Votre objectif", "Vous souhaitez progresser vers le niveau B2, préparer le DELE ou réussir un test d’admission ? Nous partons de votre niveau actuel et de votre projet pour choisir les compétences à travailler en priorité. Vous pouvez commencer même si vous n’avez pas encore de date d’examen.", "bg-accent"],
         ["Comment se déroule un cours ?", "En cours individuel, vous pratiquez sur un tableau interactif partagé et je vous corrige en direct. Si vous préparez le DELE, nous travaillons sur des tâches du format de l’examen. En tant qu’examinatrice certifiée B1–B2, je vous explique les critères de correction et vous montre comment améliorer vos réponses.", "bg-sun"],
-        ["Après chaque cours", "Vous recevez le PDF du tableau et les supports utilisés pendant la séance. Vous savez quelles erreurs retravailler, comment reprendre l’activité en autonomie et sur quoi vous concentrer avant le prochain cours.", "bg-ink"]
+        ["Après chaque cours", [
+          "Je vous envoie les notes de la séance au format PDF ainsi que les supports utilisés, que nous ayons travaillé sur le tableau interactif ou en partage d’écran. Vous pouvez reprendre les activités à votre rythme et revoir les points à retravailler avant le prochain cours.",
+          "Si vous avez choisi le tableau interactif, vous en conservez aussi l’accès pour réviser entre les séances."
+        ], "bg-ink"]
       ].map(([title, text, tone]) => (
         <div class="surface-card p-7">
           <span class:list={["mb-5 block h-1.5 w-16 rounded-full", tone]}></span>
           <h2 class="text-2xl">{title}</h2>
-          <p class="mt-3 leading-7 text-ink/75">{text}</p>
+          <div class="mt-3 space-y-3 leading-7 text-ink/75">
+            {[text].flat().map((paragraph) => <p>{paragraph}</p>)}
+          </div>
         </div>
       ))}
     </div>
