@@ -1,9 +1,8 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { siteConfig } from "@/lib/site";
+import { primaryCtas, siteConfig } from "@/lib/site";
 import FAQList from "@/components/FAQList.astro";
-import CTAFooter from "@/components/marketing/CTAFooter.astro";
 import TestimonialsSection from "@/components/marketing/TestimonialsSection.astro";
 import { faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { sortFaqs } from "@/lib/content";
@@ -222,5 +221,22 @@ const schema = [
 
   <TestimonialsSection />
 
-  <CTAFooter />
+  <section class="section-gap pt-0">
+    <div class="container-shell">
+      <div class="surface-card space-y-5 p-8 sm:p-12">
+        <h2 class="max-w-3xl text-4xl">Commencez par un premier cours d’espagnol</h2>
+        <p class="max-w-3xl text-lg leading-8 text-ink/75">
+          Vous souhaitez progresser vers le B2 ou préparer le DELE ? Indiquez-moi votre objectif avant la séance. Dès le premier cours, vous pratiquez avec une activité adaptée à votre projet. Je peux ainsi mieux situer votre niveau et vous indiquer quoi travailler en priorité.
+        </p>
+        <p class="text-ink/75"><strong>Cours individuel en ligne · 60 minutes · 25 €</strong></p>
+        <a href="https://objectif-b2-espagnol.fr/contact?utm_source=chatgpt.com" class="btn-primary">Demander un premier cours</a>
+        <p class="max-w-3xl leading-7 text-ink/75">
+          Vous avez une question avant de commencer ? Vous pouvez <a href="https://objectif-b2-espagnol.fr/bilan-gratuit/?utm_source=chatgpt.com" class="font-bold text-accent underline underline-offset-4">réserver un échange gratuit de 15 minutes</a> ou <a href="https://objectif-b2-espagnol.fr/contact?utm_source=chatgpt.com" class="font-bold text-accent underline underline-offset-4">m’écrire un message</a>.
+        </p>
+      </div>
+      <p class="mt-4 text-sm">
+        <a href={primaryCtas.guide.href} class="text-ink/75 underline underline-offset-4 hover:text-accent">{primaryCtas.guide.label}</a>
+      </p>
+    </div>
+  </section>
 </BaseLayout>
