@@ -1,6 +1,7 @@
 ---
-question: "À qui s’adresse cet accompagnement ?"
-answer: "Cet accompagnement s’adresse principalement aux étudiants et aux adultes qui souhaitent atteindre un niveau B2 pour leurs études, une certification ou un projet personnel. Il convient aussi à ceux qui n’ont pas encore le niveau requis et souhaitent progresser avec un cadre clair et un suivi personnalisé."
+question: "Puis-je commencer si je n’ai pas encore le niveau B2 ou de date d’examen ?"
 category: certification
 order: 2
 ---
+
+Oui. J’accompagne les étudiants et les adultes qui souhaitent progresser vers le B2 pour leurs études, leur travail ou un projet personnel. Nous partons de votre niveau actuel. Si vous envisagez le DELE, nous introduisons progressivement les tâches de l’examen au fil de votre préparation.

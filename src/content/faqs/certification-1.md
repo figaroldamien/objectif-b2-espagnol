@@ -1,6 +1,9 @@
 ---
-question: "En combien de temps peut-on préparer une certification B2 ?"
-answer: "La durée dépend de votre niveau de départ, du temps que vous pouvez consacrer à votre apprentissage et de la date de l’examen. Si vous êtes déjà proche du niveau B2, une préparation ciblée peut s’organiser sur 8 à 12 semaines. Si vous avez besoin de consolider vos bases, un parcours plus progressif sera nécessaire. Le bilan personnalisé permet de définir un objectif réaliste et un plan adapté à votre situation."
+question: "Par où commencer ?"
 category: certification
 order: 1
 ---
+
+Vous pouvez [demander un premier cours individuel en ligne](https://objectif-b2-espagnol.fr/contact?utm_source=chatgpt.com) de **60 minutes à 25 €**. Avant la séance, vous me communiquez votre objectif. Pendant le cours, je vous propose une activité pour mieux situer votre niveau et repérer les points à travailler en priorité.
+
+Si vous souhaitez d’abord me parler de votre projet ou me poser quelques questions, vous pouvez [réserver un échange gratuit de 15 minutes](https://objectif-b2-espagnol.fr/bilan-gratuit/?utm_source=chatgpt.com) ou [m’écrire un message](https://objectif-b2-espagnol.fr/contact?utm_source=chatgpt.com).

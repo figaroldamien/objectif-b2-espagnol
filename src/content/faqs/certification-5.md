@@ -1,6 +1,7 @@
 ---
-question: "Quelle est la différence entre progresser en langue et préparer une certification ?"
-answer: "Progresser en langue permet de développer vos compétences pour comprendre, parler et écrire avec plus d’aisance. Préparer une certification implique aussi de connaître les épreuves, de comprendre les critères d’évaluation et d’apprendre à gérer le temps. Selon vos besoins, l’accompagnement peut combiner ces deux dimensions."
+question: "Comment savoir si je suis prêt à passer l’examen ?"
 category: certification
 order: 5
 ---
+
+Les entraînements en temps limité donnent des repères concrets. Nous regardons comment vous répondez aux consignes, gérez le temps et mobilisez votre espagnol dans les différentes épreuves. Je m’appuie sur les critères du DELE pour vous indiquer ce que vous maîtrisez déjà et ce qu’il reste à travailler.

@@ -42,7 +42,7 @@ const faqs = defineCollection({
   type: "content",
   schema: z.object({
     question: z.string(),
-    answer: z.string(),
+    answer: z.string().optional(),
     category: z.enum(["certification", "lead-magnet", "contact"]).default("certification"),
     order: z.number().default(0)
   })

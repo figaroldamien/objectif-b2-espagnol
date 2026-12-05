@@ -8,11 +8,16 @@ import TestimonialsSection from "@/components/marketing/TestimonialsSection.astr
 import { faqSchema, breadcrumbSchema } from "@/lib/schema";
 import { sortFaqs } from "@/lib/content";
 
-const faqs = sortFaqs(
+const faqEntries = sortFaqs(
   await getCollection("faqs", ({ data }) => data.category === "certification")
-).map((entry) => ({
-  question: entry.data.question,
-  answer: entry.data.answer
+);
+const faqs = await Promise.all(faqEntries.map(async (entry) => {
+  const { Content } = await entry.render();
+  const answer = entry.body.trim()
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+    .replace(/\*\*/g, "");
+
+  return { question: entry.data.question, answer, Content };
 }));
 
 const schema = [
@@ -211,8 +216,7 @@ const schema = [
   <section class="section-gap">
     <div class="container-shell">
       <div class="mb-8 space-y-3">
-        <p class="eyebrow">FAQ</p>
-        <h2 class="text-4xl">Questions fréquentes sur la préparation certification</h2>
+        <h2 class="text-4xl">Questions fréquentes sur les cours et la préparation au DELE B2</h2>
       </div>
       <FAQList items={faqs} />
     </div>
